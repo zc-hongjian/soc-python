@@ -1,8 +1,9 @@
-"""Analyze web access logs for SOC-style triage.
+"""
+用于 SOC（安全运营中心）风格初步研判的 Web 访问日志分析器。
 
-The parser accepts the common combined log format used by Nginx and Apache:
+该解析器接受 Nginx 和 Apache 常用的“组合日志格式”（combined log format）：
 
-    IP - user [time] "METHOD URL PROTOCOL" STATUS SIZE "referer" "user-agent"
+    IP - 用户 [时间] "请求方法 URL 协议" 状态码 响应大小 "来源页面" "用户代理"
 """
 
 from __future__ import annotations

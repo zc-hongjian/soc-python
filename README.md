@@ -24,6 +24,12 @@ python log_analyzer.py sample_access.log --top 10
 python log_analyzer.py sample_access.log --top 10 --report report.md
 ```
 
+## 桌面软件
+
+双击 `start_soc_log_analyzer.bat` 可直接打开图形界面，选择日志文件后点击 `开始分析`，可查看高频 IP、URL、状态码和请求方法，并可导出 Markdown/CSV。
+
+入口文件：`soc_log_analyzer_gui.pyw`
+
 ## 运行测试
 
 ```bash
